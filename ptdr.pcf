@@ -1,0 +1,21 @@
+# Pin Constraints — VSDSquadron FM (ICE40UP5K-SG48)
+
+# TX pulse out → 100Ω → RJ45 pin 1
+set_io gpio2   2
+
+# Strobe in ← AND gate (74HC08) output
+set_io gpio3   3
+
+# Combined signal in ← RJ45 pin 1 tap
+set_io gpio4   4
+
+# NOT(combined) out → AND gate input B (replaces 74HC04, pin 5 invalid on SG48)
+set_io gpio6   6
+
+# UART TX → on-board FTDI
+set_io gpio14  14
+
+# RGB LED
+set_io rgb0    41
+set_io rgb1    40
+set_io rgb2    39
